@@ -625,7 +625,7 @@ class otpbutton extends StatelessWidget {
                     style: TextStyle(
                       fontSize: 25,
                       fontWeight: FontWeight(500),
-                      color: Colors.cyan,
+                      color: Colors.blue,
                     ),
                   ),
                 ),
